@@ -21,7 +21,7 @@ You need Intaglio 4. There is nothing to download first: Intaglio fetches each s
 3. Paste this address and confirm:
 
    ```
-   https://intaglio-libraries.github.io/Flowchart/
+   https://libraries.intaglio.software/Flowchart/
    ```
 
 **Flowchart** now appears in the Library panel. Use the address above, not this repository's `.git` address, which Intaglio can't read.
