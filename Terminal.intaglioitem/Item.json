@@ -1,0 +1,155 @@
+{
+  "drawing" : {
+    "arrowOrder" : [
+
+    ],
+    "arrowPool" : {
+
+    },
+    "canvasOrigin" : [
+      0,
+      0
+    ],
+    "canvasSize" : [
+      2000,
+      2000
+    ],
+    "colorModel" : "rgb",
+    "colorProfiles" : {
+      "cmyk" : {
+        "name" : "Generic CMYK Profile",
+        "systemName" : "kCGColorSpaceGenericCMYK"
+      },
+      "gray" : {
+        "name" : "Generic Gray Gamma 2.2 Profile",
+        "systemName" : "kCGColorSpaceGenericGrayGamma2_2"
+      },
+      "rgb" : {
+        "name" : "Generic RGB Profile",
+        "systemName" : "kCGColorSpaceGenericRGB"
+      }
+    },
+    "effectSources" : [
+
+    ],
+    "exportResolution" : [
+      72,
+      72
+    ],
+    "graphics" : {
+      "A5ADE27B-42EA-4DFC-9111-1DED3DA90830" : {
+        "contents" : {
+          "path" : {
+            "mode" : 3,
+            "segments" : "A187.5 125 62.5 3.141592653589793 4.71238898038469 1 0 0 1 0 0 1A312.5 125 62.5 4.71238898038469 0 1 0 0 1 0 0 1A312.5 125 62.5 0 1.5707963267948966 1 0 0 1 0 0 1A187.5 125 62.5 1.5707963267948966 3.141592653589793 1 0 0 1 0 0 1Z",
+            "style" : {
+              "owned" : {
+                "fill" : {
+                  "rgb" : [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                "lineWidth" : 4,
+                "stroke" : {
+                  "rgb" : [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "extended" : {
+          "name" : "Terminal"
+        },
+        "flags" : 5,
+        "tool" : "roundRectangle"
+      }
+    },
+    "labels" : {
+      "dimensions" : {
+        "precision" : {
+          "decimal" : 3
+        },
+        "showTrailingZeros" : false,
+        "showUnits" : false,
+        "units" : 0
+      },
+      "eraseBehind" : false,
+      "offset" : 5.669291338582678,
+      "offsetUnits" : 10,
+      "pointSize" : 10,
+      "position" : 0.5
+    },
+    "layers" : [
+      {
+        "guides" : {
+          "horizontal" : [
+
+          ],
+          "vertical" : [
+
+          ]
+        },
+        "id" : "A7691479-8C1F-4E4C-B9AB-60F2194124B8",
+        "name" : "Layer 1",
+        "printOption" : "whenVisible",
+        "rootChildren" : [
+          "A5ADE27B-42EA-4DFC-9111-1DED3DA90830"
+        ]
+      }
+    ],
+    "patternOrder" : [
+
+    ],
+    "patternPool" : {
+
+    },
+    "previewsEffectsAtLowResolution" : false,
+    "properties" : {
+
+    },
+    "styleOrder" : [
+
+    ],
+    "stylePool" : {
+
+    },
+    "subscriptScale" : {
+      "baseline" : -0.2,
+      "size" : 0.8
+    },
+    "superscriptScale" : {
+      "baseline" : 0.4,
+      "size" : 0.8
+    },
+    "swatchOrder" : [
+
+    ],
+    "swatchPool" : {
+
+    }
+  },
+  "formatVersion" : 1,
+  "id" : "98EA64BF-828A-4F29-BE61-478CF92E198E",
+  "keywords" : [
+
+  ],
+  "measurement" : {
+    "fromScale" : 1,
+    "fromUnit" : 2,
+    "precision" : {
+      "decimal" : 1
+    },
+    "toScale" : 1,
+    "toUnit" : 2
+  },
+  "minimumReaderVersion" : 1,
+  "name" : "Terminal"
+}

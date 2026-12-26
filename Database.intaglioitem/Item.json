@@ -1,0 +1,154 @@
+{
+  "drawing" : {
+    "arrowOrder" : [
+
+    ],
+    "arrowPool" : {
+
+    },
+    "canvasOrigin" : [
+      0,
+      0
+    ],
+    "canvasSize" : [
+      2000,
+      2000
+    ],
+    "colorModel" : "rgb",
+    "colorProfiles" : {
+      "cmyk" : {
+        "name" : "Generic CMYK Profile",
+        "systemName" : "kCGColorSpaceGenericCMYK"
+      },
+      "gray" : {
+        "name" : "Generic Gray Gamma 2.2 Profile",
+        "systemName" : "kCGColorSpaceGenericGrayGamma2_2"
+      },
+      "rgb" : {
+        "name" : "Generic RGB Profile",
+        "systemName" : "kCGColorSpaceGenericRGB"
+      }
+    },
+    "effectSources" : [
+
+    ],
+    "exportResolution" : [
+      72,
+      72
+    ],
+    "graphics" : {
+      "DABDF302-8B11-401D-ABDB-2FBD9AB46134" : {
+        "contents" : {
+          "path" : {
+            "mode" : 3,
+            "segments" : "M562.5000000000007 81.5C562.5000000000007 91.99341024620003 588.4674845116008 100.5 620.5000000000007 100.5C652.5325154884006 100.5 678.5000000000007 91.99341024620003 678.5000000000007 81.5M678.5 161.5L678.5000000000007 81.5C678.5000000000007 71.0065897538 652.5325154884006 62.5 620.5000000000007 62.5C588.4674845116008 62.5 562.5000000000007 71.0065897538 562.5000000000007 81.5L562.5 161.5C562.5000000000007 171.99341024620003 588.4674845116008 180.5 620.5000000000007 180.5C652.5325154884006 180.5 678.5000000000007 171.99341024620003 678.5 161.5Z",
+            "style" : {
+              "owned" : {
+                "fill" : {
+                  "rgb" : [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                "lineWidth" : 4,
+                "stroke" : {
+                  "rgb" : [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "extended" : {
+          "name" : "Database"
+        },
+        "flags" : 5
+      }
+    },
+    "labels" : {
+      "dimensions" : {
+        "precision" : {
+          "decimal" : 3
+        },
+        "showTrailingZeros" : false,
+        "showUnits" : false,
+        "units" : 0
+      },
+      "eraseBehind" : false,
+      "offset" : 5.669291338582678,
+      "offsetUnits" : 10,
+      "pointSize" : 10,
+      "position" : 0.5
+    },
+    "layers" : [
+      {
+        "guides" : {
+          "horizontal" : [
+
+          ],
+          "vertical" : [
+
+          ]
+        },
+        "id" : "9B8CEF68-F96A-4F58-ACCF-17DA05A7DA5D",
+        "name" : "Layer 1",
+        "printOption" : "whenVisible",
+        "rootChildren" : [
+          "DABDF302-8B11-401D-ABDB-2FBD9AB46134"
+        ]
+      }
+    ],
+    "patternOrder" : [
+
+    ],
+    "patternPool" : {
+
+    },
+    "previewsEffectsAtLowResolution" : false,
+    "properties" : {
+
+    },
+    "styleOrder" : [
+
+    ],
+    "stylePool" : {
+
+    },
+    "subscriptScale" : {
+      "baseline" : -0.2,
+      "size" : 0.8
+    },
+    "superscriptScale" : {
+      "baseline" : 0.4,
+      "size" : 0.8
+    },
+    "swatchOrder" : [
+
+    ],
+    "swatchPool" : {
+
+    }
+  },
+  "formatVersion" : 1,
+  "id" : "351C9694-93C3-4723-8493-A10370B30AEB",
+  "keywords" : [
+
+  ],
+  "measurement" : {
+    "fromScale" : 1,
+    "fromUnit" : 2,
+    "precision" : {
+      "decimal" : 1
+    },
+    "toScale" : 1,
+    "toUnit" : 2
+  },
+  "minimumReaderVersion" : 1,
+  "name" : "Database"
+}

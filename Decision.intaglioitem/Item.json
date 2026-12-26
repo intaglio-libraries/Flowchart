@@ -1,0 +1,155 @@
+{
+  "drawing" : {
+    "arrowOrder" : [
+
+    ],
+    "arrowPool" : {
+
+    },
+    "canvasOrigin" : [
+      0,
+      0
+    ],
+    "canvasSize" : [
+      2000,
+      2000
+    ],
+    "colorModel" : "rgb",
+    "colorProfiles" : {
+      "cmyk" : {
+        "name" : "Generic CMYK Profile",
+        "systemName" : "kCGColorSpaceGenericCMYK"
+      },
+      "gray" : {
+        "name" : "Generic Gray Gamma 2.2 Profile",
+        "systemName" : "kCGColorSpaceGenericGrayGamma2_2"
+      },
+      "rgb" : {
+        "name" : "Generic RGB Profile",
+        "systemName" : "kCGColorSpaceGenericRGB"
+      }
+    },
+    "effectSources" : [
+
+    ],
+    "exportResolution" : [
+      72,
+      72
+    ],
+    "graphics" : {
+      "E5347AF8-2F6B-4195-88BF-A1953E68825C" : {
+        "contents" : {
+          "path" : {
+            "mode" : 3,
+            "segments" : "M134 518L256 424L378 518L258 612Z",
+            "style" : {
+              "owned" : {
+                "fill" : {
+                  "rgb" : [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                "lineWidth" : 4,
+                "stroke" : {
+                  "rgb" : [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "extended" : {
+          "name" : "Decision"
+        },
+        "flags" : 5,
+        "tool" : "pen"
+      }
+    },
+    "labels" : {
+      "dimensions" : {
+        "precision" : {
+          "decimal" : 3
+        },
+        "showTrailingZeros" : false,
+        "showUnits" : false,
+        "units" : 0
+      },
+      "eraseBehind" : false,
+      "offset" : 5.669291338582678,
+      "offsetUnits" : 10,
+      "pointSize" : 10,
+      "position" : 0.5
+    },
+    "layers" : [
+      {
+        "guides" : {
+          "horizontal" : [
+
+          ],
+          "vertical" : [
+
+          ]
+        },
+        "id" : "C1325717-2203-4DCC-8BAF-AE40C1C18BD5",
+        "name" : "Layer 1",
+        "printOption" : "whenVisible",
+        "rootChildren" : [
+          "E5347AF8-2F6B-4195-88BF-A1953E68825C"
+        ]
+      }
+    ],
+    "patternOrder" : [
+
+    ],
+    "patternPool" : {
+
+    },
+    "previewsEffectsAtLowResolution" : false,
+    "properties" : {
+
+    },
+    "styleOrder" : [
+
+    ],
+    "stylePool" : {
+
+    },
+    "subscriptScale" : {
+      "baseline" : -0.2,
+      "size" : 0.8
+    },
+    "superscriptScale" : {
+      "baseline" : 0.4,
+      "size" : 0.8
+    },
+    "swatchOrder" : [
+
+    ],
+    "swatchPool" : {
+
+    }
+  },
+  "formatVersion" : 1,
+  "id" : "0C47C4A6-564A-4FC1-8B95-17CD1BCBF14F",
+  "keywords" : [
+
+  ],
+  "measurement" : {
+    "fromScale" : 1,
+    "fromUnit" : 2,
+    "precision" : {
+      "decimal" : 1
+    },
+    "toScale" : 1,
+    "toUnit" : 2
+  },
+  "minimumReaderVersion" : 1,
+  "name" : "Decision"
+}

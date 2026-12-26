@@ -1,0 +1,155 @@
+{
+  "drawing" : {
+    "arrowOrder" : [
+
+    ],
+    "arrowPool" : {
+
+    },
+    "canvasOrigin" : [
+      0,
+      0
+    ],
+    "canvasSize" : [
+      2000,
+      2000
+    ],
+    "colorModel" : "rgb",
+    "colorProfiles" : {
+      "cmyk" : {
+        "name" : "Generic CMYK Profile",
+        "systemName" : "kCGColorSpaceGenericCMYK"
+      },
+      "gray" : {
+        "name" : "Generic Gray Gamma 2.2 Profile",
+        "systemName" : "kCGColorSpaceGenericGrayGamma2_2"
+      },
+      "rgb" : {
+        "name" : "Generic RGB Profile",
+        "systemName" : "kCGColorSpaceGenericRGB"
+      }
+    },
+    "effectSources" : [
+
+    ],
+    "exportResolution" : [
+      72,
+      72
+    ],
+    "graphics" : {
+      "654EE355-A48D-497B-A2ED-B00353EEAE31" : {
+        "contents" : {
+          "path" : {
+            "mode" : 3,
+            "segments" : "A1000 1125 62.5 0 6.283185307179586 0.448 0 0 0.448 -232.5 586.5 1Z",
+            "style" : {
+              "owned" : {
+                "fill" : {
+                  "rgb" : [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                "lineWidth" : 4,
+                "stroke" : {
+                  "rgb" : [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "extended" : {
+          "name" : "On-page Connector"
+        },
+        "flags" : 5,
+        "tool" : "oval"
+      }
+    },
+    "labels" : {
+      "dimensions" : {
+        "precision" : {
+          "decimal" : 3
+        },
+        "showTrailingZeros" : false,
+        "showUnits" : false,
+        "units" : 0
+      },
+      "eraseBehind" : false,
+      "offset" : 5.669291338582678,
+      "offsetUnits" : 10,
+      "pointSize" : 10,
+      "position" : 0.5
+    },
+    "layers" : [
+      {
+        "guides" : {
+          "horizontal" : [
+
+          ],
+          "vertical" : [
+
+          ]
+        },
+        "id" : "C3F53B73-1B3D-409C-8EBF-7C1F57AC7089",
+        "name" : "Layer 1",
+        "printOption" : "whenVisible",
+        "rootChildren" : [
+          "654EE355-A48D-497B-A2ED-B00353EEAE31"
+        ]
+      }
+    ],
+    "patternOrder" : [
+
+    ],
+    "patternPool" : {
+
+    },
+    "previewsEffectsAtLowResolution" : false,
+    "properties" : {
+
+    },
+    "styleOrder" : [
+
+    ],
+    "stylePool" : {
+
+    },
+    "subscriptScale" : {
+      "baseline" : -0.2,
+      "size" : 0.8
+    },
+    "superscriptScale" : {
+      "baseline" : 0.4,
+      "size" : 0.8
+    },
+    "swatchOrder" : [
+
+    ],
+    "swatchPool" : {
+
+    }
+  },
+  "formatVersion" : 1,
+  "id" : "552DF32E-F320-404E-AD33-2954AC5AEB89",
+  "keywords" : [
+
+  ],
+  "measurement" : {
+    "fromScale" : 1,
+    "fromUnit" : 2,
+    "precision" : {
+      "decimal" : 1
+    },
+    "toScale" : 1,
+    "toUnit" : 2
+  },
+  "minimumReaderVersion" : 1,
+  "name" : "On-page Connector"
+}

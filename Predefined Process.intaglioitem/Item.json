@@ -1,0 +1,154 @@
+{
+  "drawing" : {
+    "arrowOrder" : [
+
+    ],
+    "arrowPool" : {
+
+    },
+    "canvasOrigin" : [
+      0,
+      0
+    ],
+    "canvasSize" : [
+      2000,
+      2000
+    ],
+    "colorModel" : "rgb",
+    "colorProfiles" : {
+      "cmyk" : {
+        "name" : "Generic CMYK Profile",
+        "systemName" : "kCGColorSpaceGenericCMYK"
+      },
+      "gray" : {
+        "name" : "Generic Gray Gamma 2.2 Profile",
+        "systemName" : "kCGColorSpaceGenericGrayGamma2_2"
+      },
+      "rgb" : {
+        "name" : "Generic RGB Profile",
+        "systemName" : "kCGColorSpaceGenericRGB"
+      }
+    },
+    "effectSources" : [
+
+    ],
+    "exportResolution" : [
+      72,
+      72
+    ],
+    "graphics" : {
+      "8F7053C9-B3B9-4965-8E91-DB771823F370" : {
+        "contents" : {
+          "path" : {
+            "mode" : 3,
+            "segments" : "M339 875L339 1000M161 875L161 1000M125 875L375 875L375 1000L125 1000Z",
+            "style" : {
+              "owned" : {
+                "fill" : {
+                  "rgb" : [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                "lineWidth" : 4,
+                "stroke" : {
+                  "rgb" : [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "extended" : {
+          "name" : "Predefined Process"
+        },
+        "flags" : 5
+      }
+    },
+    "labels" : {
+      "dimensions" : {
+        "precision" : {
+          "decimal" : 3
+        },
+        "showTrailingZeros" : false,
+        "showUnits" : false,
+        "units" : 0
+      },
+      "eraseBehind" : false,
+      "offset" : 5.669291338582678,
+      "offsetUnits" : 10,
+      "pointSize" : 10,
+      "position" : 0.5
+    },
+    "layers" : [
+      {
+        "guides" : {
+          "horizontal" : [
+
+          ],
+          "vertical" : [
+
+          ]
+        },
+        "id" : "5AD8B15B-B79D-49FC-AB74-E563EFE1DC54",
+        "name" : "Layer 1",
+        "printOption" : "whenVisible",
+        "rootChildren" : [
+          "8F7053C9-B3B9-4965-8E91-DB771823F370"
+        ]
+      }
+    ],
+    "patternOrder" : [
+
+    ],
+    "patternPool" : {
+
+    },
+    "previewsEffectsAtLowResolution" : false,
+    "properties" : {
+
+    },
+    "styleOrder" : [
+
+    ],
+    "stylePool" : {
+
+    },
+    "subscriptScale" : {
+      "baseline" : -0.2,
+      "size" : 0.8
+    },
+    "superscriptScale" : {
+      "baseline" : 0.4,
+      "size" : 0.8
+    },
+    "swatchOrder" : [
+
+    ],
+    "swatchPool" : {
+
+    }
+  },
+  "formatVersion" : 1,
+  "id" : "9DE89244-3605-4D63-84E0-3105623A0868",
+  "keywords" : [
+
+  ],
+  "measurement" : {
+    "fromScale" : 1,
+    "fromUnit" : 2,
+    "precision" : {
+      "decimal" : 1
+    },
+    "toScale" : 1,
+    "toUnit" : 2
+  },
+  "minimumReaderVersion" : 1,
+  "name" : "Predefined Process"
+}

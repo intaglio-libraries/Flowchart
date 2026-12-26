@@ -1,0 +1,338 @@
+{
+  "folders" : [
+
+  ],
+  "formatVersion" : 1,
+  "items" : [
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "778f8c8df045f6ee3d2371ef6893550f00516e00ba8e4dd9359de1cb16111dac",
+        "size" : 3408
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "351C9694-93C3-4723-8493-A10370B30AEB",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Database",
+      "path" : "Database.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "c0e5d48a7725b8f40892fbefc35ec04e162c54b1ce361d0bd281948d3eb62bd4",
+        "size" : 4733
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "cdaa9096a350b5501071a0b98ef273d0b8b58aeebd6e12eb5546c5e6594300be",
+        "size" : 2913
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "0C47C4A6-564A-4FC1-8B95-17CD1BCBF14F",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Decision",
+      "path" : "Decision.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "514dce0cf7a9a2ed86456325e4e819ccbaa6fd3cebb920d8b1d3087ee11cba07",
+        "size" : 9175
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "cdbe22e471b9618cef706de3d32828b63402cad7b56403e48a4b43da35a60f2e",
+        "size" : 3190
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "CA2DCA86-7E60-489C-B4B5-A1538ACECC71",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Document",
+      "path" : "Document.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "3637369cbc80a17aa9e26e90e6c08d8c710d51f74652ceafec0b53e05f36a00c",
+        "size" : 5136
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "18a30c5062f322f5036b3cc40a754218df046b4657c3779c53c76261d8b3e78f",
+        "size" : 3973
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "18850FDC-CBDE-466D-BFD8-315760C40B94",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Documents",
+      "path" : "Documents.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "471bd46a41d8e55e4f0a1fcd8a3a454e369b224df912a1f4ec82355ba656cbe1",
+        "size" : 6264
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "59879ae8dcce831e3cdc01a32917f5ba1fa4395e2d0907600b12660ebdf4a1bf",
+        "size" : 3178
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "52A5FD0C-F648-406D-9F61-2CFEBAE4D943",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Initialization",
+      "path" : "Initialization.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "a52af413c9e586edf1db81153053c049f27e6b8b08eceae60d1743cd8501f875",
+        "size" : 3240
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "4db69c94b8931d9006651e6cf6e02456af94af5ddd130c1a3742d46b1789ce08",
+        "size" : 2935
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "845E5936-CE12-4BCC-9A84-A342346E53E1",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Input-Output",
+      "path" : "Input-Output.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "56f068aef99ab1095cd6087112f42c4e50602d054bb89b02598250ce485c68eb",
+        "size" : 5264
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "6bfd26c2c1003b39448dd0c1e5373beee9cc470588755a95f3c77193af1fde86",
+        "size" : 3258
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "B0E5168E-7002-4577-B538-1E2107514951",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Manual Input",
+      "path" : "Manual Input.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "1d7126e1eff73f06ddcc4a985c8ddc9933e56b8ad54f475e2981f550339a48c0",
+        "size" : 5035
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "bdd58b46849d5aa22940e1ce6bacd20657fed9b720c6a8a696ade3e043ec6577",
+        "size" : 2943
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "869111AC-F2D6-44B6-AD24-1BAF9847DA17",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Manual Operation",
+      "path" : "Manual Operation.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "6e1081014c06270d5b538a2f35da622cfef3756d5e76b2215788ecbe16aa73d0",
+        "size" : 6572
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "b7c6fa4c9c06d47b9f5f1c62034cc2091851326c0fad3f6fb664caa64ab99ed2",
+        "size" : 2968
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "7EC9B8DD-3D28-4C0B-9FB0-91E22DE3408C",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Off-page Connector",
+      "path" : "Off-page Connector.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "57300ed07dd5bf4139184257a5571b67c8d53575be90ddd0b15faffcf8a19069",
+        "size" : 2064
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "0b84de2be613b8bd560f74fa1f9fe52e58f534ce59ab25e3380fe19eee33f208",
+        "size" : 2966
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "552DF32E-F320-404E-AD33-2954AC5AEB89",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "On-page Connector",
+      "path" : "On-page Connector.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "592a6108cf821865c3680503c81f02fb5f3d8b716a9234891042d0815d90eaac",
+        "size" : 2599
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "5dc75f463176c309aa99e4f99a195336946b50588ea32b8d98b5e0c146540bc6",
+        "size" : 2945
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "9DE89244-3605-4D63-84E0-3105623A0868",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Predefined Process",
+      "path" : "Predefined Process.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "6e849376f7139c53a5781e10b6491d658d562f4b7239efbc3fd383da2d41ffbe",
+        "size" : 2300
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "72b5b5641236fbdc3bfa91b855a5fbe9da413a23d060b9c05b3de9c960005ca0",
+        "size" : 2925
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "4CEE254D-874A-4537-AC62-65189BD7BE9B",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Process",
+      "path" : "Process.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "a7d7e7cc6e2c1d4ccc53faf19399d4a402c1ed0665a9761f462ebf931d3b17a3",
+        "size" : 2240
+      }
+    },
+    {
+      "assets" : {
+
+      },
+      "file" : {
+        "sha256" : "54d8e81a6274624313c6e51e63b46795a8156baac2caf8b63182ae83791e9178",
+        "size" : 3120
+      },
+      "fonts" : [
+        "Helvetica"
+      ],
+      "formatVersion" : 1,
+      "id" : "98EA64BF-828A-4F29-BE61-478CF92E198E",
+      "keywords" : [
+
+      ],
+      "kind" : "graphics",
+      "minimumReaderVersion" : 1,
+      "name" : "Terminal",
+      "path" : "Terminal.intaglioitem",
+      "thumbnail" : {
+        "sha256" : "d1829755f5d039ae93d39c4c199d877778d2c9780faed6fd7e2d52f452acdd64",
+        "size" : 6577
+      }
+    }
+  ],
+  "minimumReaderVersion" : 1,
+  "strings" : {
+    "sha256" : "f2c8924e1c1090e495385a44f78179e92dce798a3def8c617b32cc07b0fa80c7",
+    "size" : 5576
+  }
+}

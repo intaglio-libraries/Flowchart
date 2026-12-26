@@ -1,0 +1,154 @@
+{
+  "drawing" : {
+    "arrowOrder" : [
+
+    ],
+    "arrowPool" : {
+
+    },
+    "canvasOrigin" : [
+      0,
+      0
+    ],
+    "canvasSize" : [
+      2000,
+      2000
+    ],
+    "colorModel" : "rgb",
+    "colorProfiles" : {
+      "cmyk" : {
+        "name" : "Generic CMYK Profile",
+        "systemName" : "kCGColorSpaceGenericCMYK"
+      },
+      "gray" : {
+        "name" : "Generic Gray Gamma 2.2 Profile",
+        "systemName" : "kCGColorSpaceGenericGrayGamma2_2"
+      },
+      "rgb" : {
+        "name" : "Generic RGB Profile",
+        "systemName" : "kCGColorSpaceGenericRGB"
+      }
+    },
+    "effectSources" : [
+
+    ],
+    "exportResolution" : [
+      72,
+      72
+    ],
+    "graphics" : {
+      "48ADB68F-0E4B-4EF2-8F3D-A1CF1769E7D7" : {
+        "contents" : {
+          "path" : {
+            "mode" : 3,
+            "segments" : "M500 589.5L500 476.56984343352144C500 469.9038529727139 504.6866063379673 464.5 510.4678282365271 464.5L706.349984980814 464.5C712.1312068793738 464.5 716.8178132173412 469.9038529727139 716.8178132173412 476.56984343352144L716.8178132173412 589.5C716.8178132173412 589.5 652.9952737795111 570.8269897825652 608.4089066086706 589.5C534.5268164544598 620.442216463809 500 589.5 500 589.5ZM516.5910934301523 464.50000007335956L516.5910933913292 463.06984343352144C516.5910933913292 456.4038529727139 521.2776997292967 451 527.0589216278563 451L722.9410783721435 451C728.7223002707033 451 733.4089066086706 456.4038529727139 733.4089066086706 463.06984343352144L733.4089066086706 576C733.4089066086706 576 727.0079822808113 574.1272364523888 716.8178130663359 572.1610227731558M533.1821869336641 451.0000001467191L533.1821867826588 449.56984343352144C533.1821867826588 442.9038529727139 537.8687931206259 437.5 543.650015019186 437.5L739.5321717634729 437.5C745.3133936620325 437.5 750 442.9038529727139 750 449.56984343352144L750 562.5C750 562.5 743.5990756721408 560.6272364523888 733.4089065698477 558.6610228465154",
+            "style" : {
+              "owned" : {
+                "fill" : {
+                  "rgb" : [
+                    1,
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                "lineWidth" : 4,
+                "stroke" : {
+                  "rgb" : [
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "extended" : {
+          "name" : "Documents"
+        },
+        "flags" : 5
+      }
+    },
+    "labels" : {
+      "dimensions" : {
+        "precision" : {
+          "decimal" : 3
+        },
+        "showTrailingZeros" : false,
+        "showUnits" : false,
+        "units" : 0
+      },
+      "eraseBehind" : false,
+      "offset" : 5.669291338582678,
+      "offsetUnits" : 10,
+      "pointSize" : 10,
+      "position" : 0.5
+    },
+    "layers" : [
+      {
+        "guides" : {
+          "horizontal" : [
+
+          ],
+          "vertical" : [
+
+          ]
+        },
+        "id" : "DA56EE23-C7BB-45D2-8550-2FC3D672C6A5",
+        "name" : "Layer 1",
+        "printOption" : "whenVisible",
+        "rootChildren" : [
+          "48ADB68F-0E4B-4EF2-8F3D-A1CF1769E7D7"
+        ]
+      }
+    ],
+    "patternOrder" : [
+
+    ],
+    "patternPool" : {
+
+    },
+    "previewsEffectsAtLowResolution" : false,
+    "properties" : {
+
+    },
+    "styleOrder" : [
+
+    ],
+    "stylePool" : {
+
+    },
+    "subscriptScale" : {
+      "baseline" : -0.2,
+      "size" : 0.8
+    },
+    "superscriptScale" : {
+      "baseline" : 0.4,
+      "size" : 0.8
+    },
+    "swatchOrder" : [
+
+    ],
+    "swatchPool" : {
+
+    }
+  },
+  "formatVersion" : 1,
+  "id" : "18850FDC-CBDE-466D-BFD8-315760C40B94",
+  "keywords" : [
+
+  ],
+  "measurement" : {
+    "fromScale" : 1,
+    "fromUnit" : 2,
+    "precision" : {
+      "decimal" : 1
+    },
+    "toScale" : 1,
+    "toUnit" : 2
+  },
+  "minimumReaderVersion" : 1,
+  "name" : "Documents"
+}
