@@ -34,7 +34,7 @@
 
       },
       "file" : {
-        "sha256" : "cddb45a11e7abb30a0078591b5178b3abcbb21e9b1407beba81e8b0877fbaad1",
+        "sha256" : "bab1060c061f6329faafa959a3c7f86728efe4a3a2ab459ac3ca14a7d67df01c",
         "size" : 2913
       },
       "fonts" : [
@@ -209,8 +209,8 @@
 
       },
       "file" : {
-        "sha256" : "3ec4c13c40f524ea1ec95d6689be5fd185b6f528ffe6884da69ce65f2247966c",
-        "size" : 2968
+        "sha256" : "0b4c1b59181595bc7172adb9339b9e841a8110669fa8bb9cc7883d4950d83fdd",
+        "size" : 2970
       },
       "fonts" : [
         "Helvetica"
